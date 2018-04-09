@@ -9,4 +9,4 @@ Be sure to have the following:
 
 **Set Up**
    1. Mount the GoPro Session 5 camera unto the top of Car Simulator, there should be a small mounting piece attached: 
-![]( Prescan-Video/FrontCamera.jpg )
+![]( https://github.com/cps-interactive/Prescan-Video/blob/master/FrontCamera.jpg )
