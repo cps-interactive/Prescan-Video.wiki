@@ -20,6 +20,7 @@ Be sure to have the following:
    6. Mount the camera onto the light bar on the corner table, like so: 
 ![]( https://github.com/cps-interactive/Prescan-Video/blob/master/LightBar.jpg )
 
+
 **Part 2**: Set up for Video on Imotions and Prescan Recording
 
    1. Once the you have set up the above, open iMotions. Create a Study and fill out the respective fields.
@@ -32,8 +33,8 @@ Be sure to have the following:
    5. Now, we have set up the cameras. Onto recording PreScan.
    6. Make sure that the Simulation on PreScan is on full screen.
    7. While you are on that Specific Screen, press the Windows Button and G. This will bring up a game bar:
-![]( https://github.com/cps-interactive/Prescan-Video/blob/master/GameBar1.jpg )
+![]( https://github.com/cps-interactive/Prescan-Video/blob/master/Gamebar1.jpg )
    8. Click the record button (Red-Button). This will record the screen.
-![]( https://github.com/cps-interactive/Prescan-Video/blob/master/GameBar2.jpg )
+![]( https://github.com/cps-interactive/Prescan-Video/blob/master/Gamebar2.jpg )
    9. Once the simulation has stopped, simply press the red button again. 
    10. That's it! You'll find the recorded videos, which are MP4 files, under the Videos folder in a subfolder called Captures for later time synchronization.
