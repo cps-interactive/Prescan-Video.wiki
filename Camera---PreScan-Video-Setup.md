@@ -1,17 +1,17 @@
 **Part 1**: This Set of Instructions are to set up for the Environmental Camera and Facial Camera:
 
 Be sure to have the following:
-   1. GoPro Session 5
-   2. GoPro Session 5 Black (GoPro with Touch Screen)
+   1. GoPro Hero 5 Session
+   2. GoPro Hero 5 Black (GoPro with Touch Screen)
    3. Video Capture device
    4. USB to USB Cable
    5. microHDMI Cable
 
 **Set Up**
-   1. Mount the GoPro Session 5 camera unto the top of Car Simulator, there should be a small mounting piece attached: 
+   1. Mount the GoPro Hero 5 Session camera unto the top of Car Simulator, there should be a small mounting piece attached: 
 ![]( https://github.com/cps-interactive/Prescan-Video/blob/master/FrontCamera.jpg )
    2. Turn it on and click record. This will act as the Facial Camera. Time Synchronization can be handled after a recording.
-   3. Grab the microHDMI and connect it to the GoPro Session 5. Next connect the HDMI side of the cable to the Video Capture Device, like so: 
+   3. Grab the microHDMI and connect it to the GoPro Hero 5 Black. Next connect the HDMI side of the cable to the Video Capture Device, like so: 
 ![]( https://github.com/cps-interactive/Prescan-Video/blob/master/OutsideCamera.jpg )
 **NOTE**: The lid which covers the port for the microHDMI prevents the camera from being  mounted on, so remove by carefully lifting and tugging on it ([Video](https://youtu.be/QlOcv92rY7M))
 
@@ -26,9 +26,9 @@ Be sure to have the following:
    1. Once the you have set up the above, open iMotions. Create a Study and fill out the respective fields.
    2. Next, click on Preference and go to Global Settings.
 ![]( https://github.com/cps-interactive/Prescan-Video/blob/master/Settings1.jpg )
-   3. Click on the Video tab. For ‘Select Camera to Configure’, select scene.
+   3. Click on the Video tab. For ‘Select Camera to Configure’, select Environment. (Note the picture is wrong)
 ![]( https://github.com/cps-interactive/Prescan-Video/blob/master/Settings2.jpg )
-   4. On the drop-down underneath, there should an option to select FHD Capture. This is the Session5 Webcam. 
+   4. On the drop-down underneath, there should an option to select FHD Capture. This is the Hero 5 Webcam. 
 ![]( https://github.com/cps-interactive/Prescan-Video/blob/master/Settings3.jpg )
    5. Now, we have set up the cameras. Onto recording PreScan.
    6. Make sure that the Simulation on PreScan is on full screen.
